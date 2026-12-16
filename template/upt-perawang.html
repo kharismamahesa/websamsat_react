@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#245C43">
+  <meta name="description" content="Website informasi UPT Perawang - layanan, berita, dan informasi Samsat Bapenda Provinsi Riau.">
+  <title>UPT Perawang | Bapenda Provinsi Riau</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{brand:"#39734F",ink:"#245C43",accent:"#C4774B",mist:"#EFF4E9"},fontFamily:{sans:["DM Sans","sans-serif"]},boxShadow:{soft:"0 18px 60px rgba(15,23,42,.08)"}}}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html{scroll-behavior:smooth;scroll-padding-top:90px} body{font-family:'DM Sans',sans-serif} h1,h2{font-family:'Space Grotesk',sans-serif} code{font-family:'JetBrains Mono',monospace}
+    .hero-overlay{background:linear-gradient(90deg,rgba(5,20,27,.88) 0%,rgba(5,20,27,.68) 48%,rgba(5,20,27,.16) 100%)}
+    .text-brand{color:#39734F}.bg-brand{background-color:#39734F}
+    .focus-ring:focus-visible{outline:3px solid #C4774B;outline-offset:3px}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+    body.upt-nature{background:#f7f5ed}
+    body.upt-nature #beranda{min-height:0;background:#f7f5ed}
+    body.upt-nature #beranda>img{inset:0 auto 0 0;width:49%;height:100%;border-radius:0 0 10rem 0;object-position:center}
+    body.upt-nature #beranda>.hero-overlay{background:linear-gradient(90deg,rgba(36,92,67,.12) 0%,rgba(247,245,237,.25) 35%,#f7f5ed 57%,#f7f5ed 100%)}
+    body.upt-nature #beranda>div.absolute.border{display:none}
+    body.upt-nature #beranda>.mx-auto{min-height:640px;grid-template-columns:.95fr 1.05fr}
+    body.upt-nature #beranda>.mx-auto>div:first-child{order:2;color:#193d2d}
+    body.upt-nature #beranda>.mx-auto>div:nth-child(2){display:block;order:1}
+    body.upt-nature #beranda .max-w-2xl>div:first-child{border-color:rgba(36,92,67,.18);background:rgba(36,92,67,.08);color:#245C43}
+    body.upt-nature #beranda .max-w-2xl>p{color:#496354}
+    body.upt-nature #beranda .max-w-2xl>div:last-child p{color:#496354}
+    body.upt-nature #beranda .max-w-2xl a[href="#profil"]{border-color:rgba(36,92,67,.4);color:#245C43}
+    body.upt-nature #beranda .max-w-sm{border-color:rgba(255,255,255,.75);background:rgba(36,92,67,.88)}
+    body.upt-nature #layanan{background:#ecefe4}
+    body.upt-nature #layanan article{border-color:#dbe1d2;border-radius:2rem 1rem 2rem 1rem;background:#fffefa}
+    body.upt-nature #berita article{border-color:#e3e5d8;border-radius:1.5rem;background:#fffefa}
+    @media(max-width:767px){
+      body.upt-nature #beranda>img{inset:auto 0 0;width:100%;height:38%;border-radius:0;opacity:.25}
+      body.upt-nature #beranda>.hero-overlay{background:linear-gradient(180deg,#f7f5ed 0%,#f7f5ed 60%,rgba(247,245,237,.4) 100%)}
+      body.upt-nature #beranda>.mx-auto{min-height:650px;grid-template-columns:1fr}
+      body.upt-nature #beranda>.mx-auto>div:first-child{order:1}
+      body.upt-nature #beranda>.mx-auto>div:nth-child(2){display:none}
+    }
+  </style>
+</head>
+<body class="upt-nature bg-white text-slate-800 antialiased">
+  <div class="bg-ink text-white"><div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-2.5 text-[11px] font-medium sm:px-8"><span class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-accent"></span> BADAN PENDAPATAN DAERAH PROVINSI RIAU</span><span class="hidden sm:block">Portal Informasi UPT Perawang</span><a class="focus-ring rounded underline decoration-white/40 underline-offset-4 hover:decoration-white" href="#kontak">Informasi kantor</a></div></div>
+  <header class="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Navigasi utama">
+      <a href="#beranda" class="focus-ring flex items-center gap-3 rounded-lg">
+        <div class="grid h-11 w-11 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-brand/20"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 4l9 6.5M5.5 9.5V20h13V9.5M9 20v-6h6v6"/><path d="M12 7.5v2"/></svg></div>
+        <span><strong class="block text-sm font-extrabold tracking-tight text-slate-900">BAPENDA RIAU</strong><span class="block text-[11px] font-semibold text-slate-500">UPT Perawang</span></span>
+      </a>
+      <div class="hidden items-center gap-8 md:flex"><a class="focus-ring rounded text-sm font-semibold text-brand" href="#beranda">Beranda</a><a class="focus-ring rounded text-sm font-semibold text-slate-600 hover:text-brand" href="#berita">Berita</a><a class="focus-ring rounded text-sm font-semibold text-slate-600 hover:text-brand" href="#layanan">Layanan</a><a class="focus-ring rounded text-sm font-semibold text-slate-600 hover:text-brand" href="#faq">FAQ</a></div>
+      <a href="#layanan" class="focus-ring hidden rounded-full bg-brand px-5 py-3 text-xs font-bold text-white shadow-lg shadow-brand/20 transition hover:-translate-y-0.5 hover:opacity-90 md:inline-flex">Jelajahi Layanan <span class="ml-2">↗</span></a>
+      <button id="menuBtn" class="focus-ring grid h-11 w-11 place-items-center rounded-xl border border-slate-200 text-slate-700 md:hidden" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+    <div id="mobileMenu" class="hidden border-t border-slate-100 bg-white px-5 py-3 md:hidden"><div class="mx-auto grid max-w-7xl gap-1"><a class="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-mist" href="#beranda">Beranda</a><a class="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-mist" href="#berita">Berita</a><a class="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-mist" href="#layanan">Layanan</a><a class="rounded-lg px-3 py-3 text-sm font-semibold hover:bg-mist" href="#faq">FAQ</a></div></div>
+  </header>
+
+  <main>
+    <section id="beranda" class="relative isolate min-h-[650px] overflow-hidden bg-ink">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85" alt="Hutan hijau dengan pepohonan tinggi" class="absolute inset-0 -z-20 h-full w-full object-cover" fetchpriority="high">
+      <div class="hero-overlay absolute inset-0 -z-10"></div><div class="absolute -right-20 top-20 -z-10 h-72 w-72 rounded-full border border-white/20"></div><div class="absolute -right-8 top-32 -z-10 h-52 w-52 rounded-full border border-white/20"></div>
+      <div class="mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1.1fr_.9fr]">
+        <div class="max-w-2xl text-white"><div class="mb-7 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-[10px] font-bold tracking-[.18em] text-white/90 backdrop-blur"><span class="h-2 w-2 rounded-full bg-accent"></span>PELAYANAN PUBLIK • PERAWANG</div>
+          <h1 class="text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">Tumbuh Bersama,<br><span class='text-brand'>Melayani Lebih Baik.</span></h1><p class="mt-6 max-w-xl text-sm leading-7 text-white/80 sm:text-base">Portal informasi pelayanan Samsat Perawang. Akses panduan layanan, berita, dan informasi penting secara praktis.</p>
+          <div class="mt-9 flex flex-wrap gap-3"><a href="#layanan" class="focus-ring inline-flex min-h-12 items-center rounded-full bg-accent px-6 text-sm font-extrabold text-ink transition hover:brightness-105">Lihat Layanan <span class="ml-3">↗</span></a><a href="#profil" class="focus-ring inline-flex min-h-12 items-center rounded-full border border-white/40 px-6 text-sm font-bold text-white transition hover:bg-white/10">Tentang UPT</a></div>
+          <div class="mt-14 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/20 pt-6"><div><p class="text-[10px] font-bold tracking-[.18em] text-white/55">KOMITMEN KAMI</p><p class="mt-1 text-sm font-bold text-white">Bertumbuh • Bersinergi • Melayani</p></div><div class="hidden h-9 w-px bg-white/25 sm:block"></div><p class="max-w-xs text-xs leading-5 text-white/65">Bersama menghadirkan pelayanan publik yang semakin baik bagi masyarakat.</p></div>
+        </div>
+        <div class="hidden lg:block"><div class="ml-auto max-w-sm rounded-3xl border border-white/25 bg-white/10 p-7 text-white shadow-2xl backdrop-blur-md"><p class="text-xs font-bold tracking-[.2em] text-white/65">PORTAL RESMI</p><div class="my-6 h-px bg-white/20"></div><p class="text-3xl font-extrabold leading-tight">UPT Perawang</p><p class="mt-3 text-sm leading-6 text-white/75">Pelayanan masyarakat wilayah Perawang</p><div class="mt-8 flex items-center justify-between"><span class="text-xs font-semibold text-white/70">Bapenda Provinsi Riau</span><span class="grid h-10 w-10 place-items-center rounded-full bg-accent text-ink">↗</span></div></div></div>
+      </div>
+      <div class="absolute bottom-0 left-0 h-1.5 w-full bg-gradient-to-r from-brand via-accent to-transparent"></div>
+    </section>
+
+    <section class="relative z-10 mx-auto -mt-1 max-w-7xl px-5 sm:px-8"><div class="grid grid-cols-1 overflow-hidden rounded-b-2xl border border-slate-100 bg-white shadow-soft sm:grid-cols-3">
+      <div class="flex items-center gap-4 border-b border-slate-100 p-6 sm:border-b-0 sm:border-r"><span class="grid h-11 w-11 place-items-center rounded-xl bg-mist text-brand">✓</span><div><p class="text-sm font-extrabold text-slate-900">Peduli</p><p class="text-xs text-slate-500">Informasi mudah dipahami</p></div></div>
+      <div class="flex items-center gap-4 border-b border-slate-100 p-6 sm:border-b-0 sm:border-r"><span class="grid h-11 w-11 place-items-center rounded-xl bg-mist text-brand">◎</span><div><p class="text-sm font-extrabold text-slate-900">Bersinergi</p><p class="text-xs text-slate-500">Alur layanan lebih jelas</p></div></div>
+      <div class="flex items-center gap-4 p-6"><span class="grid h-11 w-11 place-items-center rounded-xl bg-mist text-brand">✳</span><div><p class="text-sm font-extrabold text-slate-900">Berkualitas</p><p class="text-xs text-slate-500">Mengutamakan masyarakat</p></div></div>
+    </div></section>
+
+    <section id="profil" class="mx-auto grid max-w-7xl gap-10 px-5 py-24 sm:px-8 lg:grid-cols-[.8fr_1.2fr] lg:items-center">
+      <div><p class="mb-4 text-xs font-extrabold tracking-[.2em] text-brand">TENTANG KAMI</p><h2 class="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">Bersinergi untuk pelayanan yang berkualitas</h2></div>
+      <div class="lg:pl-12"><p class="text-base leading-8 text-slate-600">Menghadirkan informasi pelayanan yang mudah dipahami sebagai bagian dari upaya meningkatkan kualitas layanan publik.</p><div class="mt-7 flex items-center gap-3"><span class="h-1 w-12 rounded-full bg-brand"></span><span class="text-xs font-bold tracking-wider text-slate-500">UPT PERAWANG • BAPENDA RIAU</span></div></div>
+    </section>
+
+    <section id="layanan" class="bg-mist/70 py-24"><div class="mx-auto max-w-7xl px-5 sm:px-8"><div class="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p class="mb-4 text-xs font-extrabold tracking-[.2em] text-brand">LAYANAN KAMI</p><h2 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Apa yang bisa kami bantu?</h2><p class="mt-3 max-w-xl text-sm leading-6 text-slate-500">Pilih layanan untuk melihat gambaran informasi dan persyaratan yang perlu dipersiapkan.</p></div><a href="#kontak" class="focus-ring rounded-full border border-brand/30 px-5 py-3 text-xs font-bold text-brand hover:bg-white">Butuh bantuan? ↗</a></div><div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="service-card group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl">
+        <div class="mb-8 flex items-center justify-between"><span class="text-sm font-bold tracking-[.18em] text-brand">01</span><span class="grid h-10 w-10 place-items-center rounded-full bg-brand/10 text-brand transition group-hover:bg-brand group-hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h10v18H7zM9 7h6M9 11h6M9 15h4"/></svg></span></div>
+        <h3 class="mb-2 text-lg font-bold text-slate-900">Pengesahan STNK Tahunan</h3><p class="text-sm leading-6 text-slate-500">Informasi dokumen dan alur pengesahan STNK tahunan.</p>
+        <a href="#kontak" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand">Lihat informasi <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl">
+        <div class="mb-8 flex items-center justify-between"><span class="text-sm font-bold tracking-[.18em] text-brand">02</span><span class="grid h-10 w-10 place-items-center rounded-full bg-brand/10 text-brand transition group-hover:bg-brand group-hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h10v18H7zM9 7h6M9 11h6M9 15h4"/></svg></span></div>
+        <h3 class="mb-2 text-lg font-bold text-slate-900">Perpanjangan STNK 5 Tahunan</h3><p class="text-sm leading-6 text-slate-500">Panduan perpanjangan STNK dan penggantian TNKB.</p>
+        <a href="#kontak" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand">Lihat informasi <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl">
+        <div class="mb-8 flex items-center justify-between"><span class="text-sm font-bold tracking-[.18em] text-brand">03</span><span class="grid h-10 w-10 place-items-center rounded-full bg-brand/10 text-brand transition group-hover:bg-brand group-hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h10v18H7zM9 7h6M9 11h6M9 15h4"/></svg></span></div>
+        <h3 class="mb-2 text-lg font-bold text-slate-900">Mutasi & Balik Nama</h3><p class="text-sm leading-6 text-slate-500">Informasi proses administrasi mutasi dan perubahan kepemilikan.</p>
+        <a href="#kontak" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand">Lihat informasi <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card group rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl">
+        <div class="mb-8 flex items-center justify-between"><span class="text-sm font-bold tracking-[.18em] text-brand">04</span><span class="grid h-10 w-10 place-items-center rounded-full bg-brand/10 text-brand transition group-hover:bg-brand group-hover:text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h10v18H7zM9 7h6M9 11h6M9 15h4"/></svg></span></div>
+        <h3 class="mb-2 text-lg font-bold text-slate-900">Informasi PKB</h3><p class="text-sm leading-6 text-slate-500">Konsultasi dan informasi pajak kendaraan bermotor.</p>
+        <a href="#kontak" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand">Lihat informasi <span aria-hidden="true">→</span></a>
+      </article></div></div></section>
+
+    <section id="berita" class="mx-auto max-w-7xl px-5 py-24 sm:px-8"><div class="mb-12 flex flex-wrap items-end justify-between gap-5"><div><p class="mb-4 text-xs font-extrabold tracking-[.2em] text-brand">KABAR & INFORMASI</p><h2 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Berita terbaru</h2><p class="mt-3 text-sm text-slate-500">Informasi dan kabar seputar pelayanan UPT.</p></div><a href="#kontak" class="focus-ring text-sm font-bold text-brand hover:underline">Lihat semua berita →</a></div><div class="grid gap-6 md:grid-cols-3">
+      <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex h-40 items-end bg-gradient-to-br from-brand/15 via-brand/5 to-accent/25 p-5"><span class="rounded-full bg-white px-3 py-1 text-[11px] font-bold tracking-wider text-brand">INFORMASI</span></div>
+        <div class="p-6"><p class="mb-2 text-xs text-slate-400">Informasi UPT • Konten contoh</p><h3 class="mb-2 text-lg font-bold leading-snug text-slate-900">Informasi layanan Samsat Perawang</h3><p class="text-sm leading-6 text-slate-500">Kenali layanan yang tersedia dan persyaratan administrasinya.</p><a href="#kontak" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand">Baca selengkapnya <span>→</span></a></div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex h-40 items-end bg-gradient-to-br from-brand/15 via-brand/5 to-accent/25 p-5"><span class="rounded-full bg-white px-3 py-1 text-[11px] font-bold tracking-wider text-brand">EDUKASI</span></div>
+        <div class="p-6"><p class="mb-2 text-xs text-slate-400">Informasi UPT • Konten contoh</p><h3 class="mb-2 text-lg font-bold leading-snug text-slate-900">Langkah sederhana sebelum ke kantor Samsat</h3><p class="text-sm leading-6 text-slate-500">Persiapkan dokumen sesuai layanan yang akan Anda gunakan.</p><a href="#kontak" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand">Baca selengkapnya <span>→</span></a></div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex h-40 items-end bg-gradient-to-br from-brand/15 via-brand/5 to-accent/25 p-5"><span class="rounded-full bg-white px-3 py-1 text-[11px] font-bold tracking-wider text-brand">PENGUMUMAN</span></div>
+        <div class="p-6"><p class="mb-2 text-xs text-slate-400">Informasi UPT • Konten contoh</p><h3 class="mb-2 text-lg font-bold leading-snug text-slate-900">Informasi resmi pelayanan masyarakat</h3><p class="text-sm leading-6 text-slate-500">Ikuti pembaruan dari kanal informasi resmi.</p><a href="#kontak" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand">Baca selengkapnya <span>→</span></a></div>
+      </article></div></section>
+
+    <section id="faq" class="bg-slate-50 py-24"><div class="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[.7fr_1.3fr]"><div><p class="mb-4 text-xs font-extrabold tracking-[.2em] text-brand">PUSAT BANTUAN</p><h2 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Pertanyaan yang sering diajukan.</h2><p class="mt-4 text-sm leading-7 text-slate-500">Temukan jawaban singkat untuk membantu Anda mempersiapkan kebutuhan layanan.</p><a href="#kontak" class="mt-7 inline-flex rounded-full bg-brand px-5 py-3 text-xs font-bold text-white hover:opacity-90">Hubungi kantor ↗</a></div><div>
+      <details class="group border-b border-slate-200 py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-brand"><span>Bagaimana memulai pengurusan administrasi kendaraan?</span><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand/10 text-brand transition group-open:rotate-45">+</span></summary><p class="max-w-3xl pt-4 pr-10 text-sm leading-7 text-slate-600">Tentukan jenis layanan yang dibutuhkan, lalu periksa persyaratan dokumen sebelum datang ke kantor.</p></details>
+
+      <details class="group border-b border-slate-200 py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-brand"><span>Apakah informasi pada halaman ini selalu terbaru?</span><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand/10 text-brand transition group-open:rotate-45">+</span></summary><p class="max-w-3xl pt-4 pr-10 text-sm leading-7 text-slate-600">Halaman ini merupakan kanal informasi. Untuk kepastian jadwal dan ketentuan terbaru, periksa pengumuman resmi.</p></details>
+
+      <details class="group border-b border-slate-200 py-5"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-brand"><span>Bagaimana jika saya masih memiliki pertanyaan?</span><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand/10 text-brand transition group-open:rotate-45">+</span></summary><p class="max-w-3xl pt-4 pr-10 text-sm leading-7 text-slate-600">Gunakan kanal kontak resmi kantor atau datang ke petugas pelayanan untuk mendapatkan arahan.</p></details></div></div></section>
+
+    <section id="kontak" class="mx-auto max-w-7xl px-5 py-20 sm:px-8"><div class="relative overflow-hidden rounded-3xl bg-ink px-7 py-12 text-white sm:px-12 sm:py-14"><div class="absolute -right-12 -top-24 h-72 w-72 rounded-full border border-white/10"></div><div class="absolute -right-4 -top-16 h-56 w-56 rounded-full border border-white/10"></div><div class="relative max-w-2xl"><p class="mb-4 text-xs font-bold tracking-[.2em] text-accent">KAMI SIAP MEMBANTU</p><h2 class="text-3xl font-extrabold leading-tight sm:text-4xl">Butuh informasi lebih lanjut?</h2><p class="mt-4 text-sm leading-7 text-white/70">Hubungi kanal resmi Bapenda Provinsi Riau atau kunjungi kantor pelayanan untuk memperoleh informasi yang akurat.</p><a href="https://bapenda.riau.go.id" target="_blank" rel="noopener noreferrer" class="focus-ring mt-8 inline-flex min-h-12 items-center rounded-full bg-accent px-6 text-sm font-extrabold text-ink hover:brightness-105">Kunjungi Bapenda Riau ↗</a></div></div></section>
+  </main>
+  <footer class="border-t border-slate-100 bg-white"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-5 px-5 py-8 sm:px-8 md:flex-row md:items-center"><div><p class="text-sm font-extrabold text-slate-900">BAPENDA PROVINSI RIAU</p><p class="mt-1 text-xs text-slate-500">Portal informasi UPT Perawang</p></div><p class="text-xs text-slate-400">© <span id="year"></span> Bapenda Provinsi Riau. Seluruh hak cipta dilindungi.</p></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');const mobileMenu=document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click',()=>{const isOpen=!mobileMenu.classList.contains('hidden');mobileMenu.classList.toggle('hidden');menuBtn.setAttribute('aria-expanded',String(!isOpen));menuBtn.setAttribute('aria-label',isOpen?'Buka menu navigasi':'Tutup menu navigasi');});
+    mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');menuBtn.setAttribute('aria-label','Buka menu navigasi');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body></html>
